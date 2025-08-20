@@ -1,0 +1,428 @@
+[
+    {
+        "price": 300.0,
+        "address": "Белинского ул, 15, Минск",
+        "url": "https://re.kufar.by/vi/1029863235",
+        "metro": null
+    },
+    {
+        "price": 335.83,
+        "address": "Казинца ул, 74, Минск",
+        "url": "https://re.kufar.by/vi/1029860695",
+        "metro": null
+    },
+    {
+        "price": 250.0,
+        "address": "Калиновского ул, 54к2, Минск",
+        "url": "https://re.kufar.by/vi/1029856973",
+        "metro": "Восток"
+    },
+    {
+        "price": 285.46,
+        "address": "Ландера ул, 52, Минск",
+        "url": "https://re.kufar.by/vi/1029849815",
+        "metro": null
+    },
+    {
+        "price": 295.53,
+        "address": "Розы Люксембург ул, 197, Минск",
+        "url": "https://re.kufar.by/vi/1029846641",
+        "metro": "Грушевка"
+    },
+    {
+        "price": 200.0,
+        "address": "Леонида Щемелёва ул, 14, Минск",
+        "url": "https://re.kufar.by/vi/1029843582",
+        "metro": "Аэродромная"
+    },
+    {
+        "price": 268.66,
+        "address": "Павловского ул, 54А, Минск",
+        "url": "https://re.kufar.by/vi/1029841849",
+        "metro": null
+    },
+    {
+        "price": 302.25,
+        "address": "Независимости пр, Минск",
+        "url": "https://re.kufar.by/vi/1029839405",
+        "metro": "Московская"
+    },
+    {
+        "price": 300.0,
+        "address": "Минск",
+        "url": "https://re.kufar.by/vi/1029835801",
+        "metro": "Петровщина"
+    },
+    {
+        "price": 330.0,
+        "address": "Московский район, Минск",
+        "url": "https://re.kufar.by/vi/1029827134",
+        "metro": "Михалово"
+    },
+    {
+        "price": 300.0,
+        "address": "Дзержинского пр, Минск",
+        "url": "https://re.kufar.by/vi/1029826547",
+        "metro": "Михалово"
+    },
+    {
+        "price": 100.0,
+        "address": "Сергея Есенина ул, 131, Минск",
+        "url": "https://re.kufar.by/vi/1029819924",
+        "metro": null
+    },
+    {
+        "price": 320.0,
+        "address": "Гая ул, 15, Минск",
+        "url": "https://re.kufar.by/vi/1029817117",
+        "metro": null
+    },
+    {
+        "price": 335.83,
+        "address": "Голубева ул, 14, Минск",
+        "url": "https://re.kufar.by/vi/1029816053",
+        "metro": "Петровщина"
+    },
+    {
+        "price": 200.0,
+        "address": "Асаналиева ул, 13к1, Минск",
+        "url": "https://re.kufar.by/vi/1029810102",
+        "metro": "Неморшанский сад"
+    },
+    {
+        "price": 250.0,
+        "address": "Матусевича ул, 57, Минск",
+        "url": "https://re.kufar.by/vi/1028754157",
+        "metro": null
+    },
+    {
+        "price": 270.0,
+        "address": "Минск",
+        "url": "https://re.kufar.by/vi/1029802903",
+        "metro": "Каменная горка"
+    },
+    {
+        "price": 325.75,
+        "address": "Белецкого ул, 14к2, Минск",
+        "url": "https://re.kufar.by/vi/1029802850",
+        "metro": null
+    },
+    {
+        "price": 250.0,
+        "address": "Минск",
+        "url": "https://re.kufar.by/vi/1029800231",
+        "metro": "Партизанская"
+    },
+    {
+        "price": 340.0,
+        "address": "Логойский тракт, 27, Минск",
+        "url": "https://re.kufar.by/vi/1029800074",
+        "metro": null
+    },
+    {
+        "price": 340.0,
+        "address": "Илимская ул, 17, Минск",
+        "url": "https://re.kufar.by/vi/1029799846",
+        "metro": null
+    },
+    {
+        "price": 340.0,
+        "address": "Гало ул, 6, Минск",
+        "url": "https://re.kufar.by/vi/1029749198",
+        "metro": null
+    },
+    {
+        "price": 300.0,
+        "address": "Каменногорская ул, 94, Минск",
+        "url": "https://re.kufar.by/vi/1029788355",
+        "metro": null
+    },
+    {
+        "price": 151.12,
+        "address": "Холмогорская ул, 51, Минск",
+        "url": "https://re.kufar.by/vi/1019112146",
+        "metro": null
+    },
+    {
+        "price": 321.22,
+        "address": "Брилевская ул, 35, Минск",
+        "url": "https://re.kufar.by/vi/1018493473",
+        "metro": null
+    },
+    {
+        "price": 300.0,
+        "address": "Газеты Правда пр, 14, Минск",
+        "url": "https://re.kufar.by/vi/1029723045",
+        "metro": "Петровщина"
+    },
+    {
+        "price": 250.0,
+        "address": "Михаила Савицкого ул, 35, Минск",
+        "url": "https://re.kufar.by/vi/1029719041",
+        "metro": "Аэродромная"
+    },
+    {
+        "price": 250.0,
+        "address": "Максима Богдановича ул, 139А, Минск",
+        "url": "https://re.kufar.by/vi/1029708666",
+        "metro": null
+    },
+    {
+        "price": 180.0,
+        "address": "Восточная ул, 50, Минск",
+        "url": "https://re.kufar.by/vi/1029707031",
+        "metro": null
+    },
+    {
+        "price": 285.46,
+        "address": "Жудро ул, 53, Минск",
+        "url": "https://re.kufar.by/vi/1029706967",
+        "metro": null
+    },
+    {
+        "price": "280.00",
+        "address": "Минск, улица Космонавтов, 23 к3",
+        "url": "https://r.onliner.by/ak/apartments/941834",
+        "metro": null
+    },
+    {
+        "price": "250.00",
+        "address": "Минск, Железнодорожная улица, 5",
+        "url": "https://r.onliner.by/ak/apartments/942406",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Минск, улица Одинцова, 23 к1",
+        "url": "https://r.onliner.by/ak/apartments/941328",
+        "metro": null
+    },
+    {
+        "price": "230.00",
+        "address": "Ждановіцкі сельскі Савет, Zhdanovichy, Магістральная вуліца",
+        "url": "https://r.onliner.by/ak/apartments/906611",
+        "metro": null
+    },
+    {
+        "price": "290.00",
+        "address": "Ждановіцкі сельскі Савет, Zhdanovichy, Магістральная вуліца",
+        "url": "https://r.onliner.by/ak/apartments/923208",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Минск, Алтайская улица",
+        "url": "https://r.onliner.by/ak/apartments/400825",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Боровлянский сельский Совет, Лесной, 6",
+        "url": "https://r.onliner.by/ak/apartments/759559",
+        "metro": null
+    },
+    {
+        "price": "319.04",
+        "address": "Минск, Грибной переулок, 28",
+        "url": "https://r.onliner.by/ak/apartments/449278",
+        "metro": null
+    },
+    {
+        "price": "310.00",
+        "address": "Минск, улица Жудро, 61",
+        "url": "https://r.onliner.by/ak/apartments/942415",
+        "metro": null
+    },
+    {
+        "price": "250.00",
+        "address": "Минск, улица Матусевича, 57",
+        "url": "https://r.onliner.by/ak/apartments/918136",
+        "metro": null
+    },
+    {
+        "price": "250.00",
+        "address": "Минск, Байкальская улица, 58 к1",
+        "url": "https://r.onliner.by/ak/apartments/940729",
+        "metro": null
+    },
+    {
+        "price": "120.00",
+        "address": "Боровлянский сельский Совет, Копище, Пилотная улица",
+        "url": "https://r.onliner.by/ak/apartments/942227",
+        "metro": null
+    },
+    {
+        "price": "320.00",
+        "address": "Минск, улица Чернышевского, 11",
+        "url": "https://r.onliner.by/ak/apartments/942218",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Минск, улица Рафиева, 29 к2",
+        "url": "https://r.onliner.by/ak/apartments/907777",
+        "metro": null
+    },
+    {
+        "price": "150.00",
+        "address": "Минск, Белградская улица, 4",
+        "url": "https://r.onliner.by/ak/apartments/941608",
+        "metro": null
+    },
+    {
+        "price": "90.00",
+        "address": "Боровлянский сельский Совет, Боровляны",
+        "url": "https://r.onliner.by/ak/apartments/942005",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Minsk, праспект Пушкіна, 55",
+        "url": "https://r.onliner.by/ak/apartments/941670",
+        "metro": null
+    },
+    {
+        "price": "275.00",
+        "address": "Минск, улица Коржа, 7",
+        "url": "https://r.onliner.by/ak/apartments/644413",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Минск, улица Воронянского, 62",
+        "url": "https://r.onliner.by/ak/apartments/941489",
+        "metro": null
+    },
+    {
+        "price": "300.00",
+        "address": "Минск, проспект Независимости, 133",
+        "url": "https://r.onliner.by/ak/apartments/941480",
+        "metro": null
+    },
+    {
+        "price": "117.54",
+        "address": "Боровлянский сельский Совет, Боровляны, Октябрьская улица",
+        "url": "https://r.onliner.by/ak/apartments/940974",
+        "metro": null
+    },
+    {
+        "price": "181.35",
+        "address": "Минск, Антоновская улица, 2",
+        "url": "https://r.onliner.by/ak/apartments/941168",
+        "metro": null
+    },
+    {
+        "price": "111.00",
+        "address": "Минск, Ангарская улица, 169",
+        "url": "https://r.onliner.by/ak/apartments/940727",
+        "metro": null
+    },
+    {
+        "price": "150.00",
+        "address": "Колодищанский сельский Совет, Колодищи, улица Кленовая Аллея, 36",
+        "url": "https://r.onliner.by/ak/apartments/939516",
+        "metro": null
+    },
+    {
+        "price": "292.00",
+        "address": "Минск, Логойский тракт, 11",
+        "url": "https://r.onliner.by/ak/apartments/939677",
+        "metro": null
+    },
+    {
+        "price": "151.12",
+        "address": "Минск, проспект Газеты Звязда, 9",
+        "url": "https://r.onliner.by/ak/apartments/940659",
+        "metro": null
+    },
+    {
+        "price": "151.12",
+        "address": "Минск, улица Мележа, 5",
+        "url": "https://r.onliner.by/ak/apartments/940656",
+        "metro": null
+    },
+    {
+        "price": 330.0,
+        "address": "Нёманская ул, 75, Минск",
+        "url": "https://re.kufar.by/vi/1029921531",
+        "metro": null
+    },
+    {
+        "price": 300.0,
+        "address": "Воронянского ул, 11, Минск",
+        "url": "https://re.kufar.by/vi/1029904804",
+        "metro": "Институт культуры"
+    },
+    {
+        "price": 300.0,
+        "address": "Калиновского ул, Минск",
+        "url": "https://re.kufar.by/vi/1029902207",
+        "metro": null
+    },
+    {
+        "price": 330.0,
+        "address": "Нёманская ул, 76, Минск",
+        "url": "https://re.kufar.by/vi/1029925154",
+        "metro": null
+    },
+    {
+        "price": 300.0,
+        "address": "Логойский тракт, 1к4, Минск",
+        "url": "https://re.kufar.by/vi/1029926548",
+        "metro": null
+    },
+    {
+        "price": 280.0,
+        "address": "Казимировская ул, 21, Минск",
+        "url": "https://re.kufar.by/vi/1029927263",
+        "metro": null
+    },
+    {
+        "price": 250.0,
+        "address": "Ташкентская ул, 26, Минск",
+        "url": "https://re.kufar.by/vi/1029931611",
+        "metro": null
+    },
+    {
+        "price": 300.0,
+        "address": "Волгоградская ул, 39, Минск",
+        "url": "https://re.kufar.by/vi/1029931646",
+        "metro": null
+    },
+    {
+        "price": 150.0,
+        "address": "Брилевская ул, 24, Минск",
+        "url": "https://re.kufar.by/vi/1029931751",
+        "metro": null
+    },
+    {
+        "price": 251.87,
+        "address": "Передовая ул, 5, Минск",
+        "url": "https://re.kufar.by/vi/1029933669",
+        "metro": "Тракторный завод"
+    },
+    {
+        "price": 250.0,
+        "address": "Вилейская ул, 5, Минск",
+        "url": "https://re.kufar.by/vi/1029933917",
+        "metro": null
+    },
+    {
+        "price": 340.0,
+        "address": "Пономарёва ул, 10, Минск",
+        "url": "https://re.kufar.by/vi/1029843614",
+        "metro": null
+    },
+    {
+        "price": 335.83,
+        "address": "Голодеда ул, 11, Минск",
+        "url": "https://re.kufar.by/vi/1029837052",
+        "metro": null
+    },
+    {
+        "price": 285.46,
+        "address": "Газеты Звязда пр, 10к4, Минск",
+        "url": "https://re.kufar.by/vi/1029936163",
+        "metro": null
+    }
+]
